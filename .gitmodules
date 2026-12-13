@@ -1,4 +1,4 @@
 [submodule "pybossa-prod"]
 	path = pybossa-prod
-	url = https://github.com/CitizenScienceCenter/pybossa.git
+	url = https://github.com/CitizenScienceZurich/pybossa.git
 	branch = prod
