@@ -112,7 +112,6 @@ Target: the `*-backend.csz.internal` VM. `.env.deploy` points `POSTGRES_HOST` to
 ## Known issues
 
 - The `pybossa-prod` submodule is not used: the Dockerfile clones from GitHub (the `COPY pybossa-prod` line is commented out). Builds therefore need `--no-cache` to pick up new commits.
-- `pybossa/` (untracked) is a leftover of an earlier submodule (its `.git` points to the missing `.git/modules/pybossa`). It is not used and can be deleted.
 - `alembic upgrade head` is commented out in `entrypoint.sh`, so schema migrations are not applied automatically.
 - `redis-master` (6379) and `redis-sentinel` (26379) are published on all host interfaces without authentication. Restrict them with a firewall or remove `ports:`.
 - The maintenance switch in the nginx template checks `/app/pybossa/pybossa/503.html`. That path is not mounted in the `webserver` container, so the switch has no effect.
